@@ -1,0 +1,16 @@
+question,option_a,option_b,option_c,correct_answer
+p5.js 是什麼?,遊戲引擎,JavaScript函式庫,CSS框架,JavaScript函式庫
+哪一個是前端框架?,React,Express,Django,React
+哪種語言主要用於樣式設計?,HTML,JavaScript,CSS,CSS
+哪個 HTML 標籤用於段落?,<p>,<div>,<span>,<p>
+JavaScript 檔案的副檔名是?,.js,.html,.css,.js
+哪一種語言主要用來設計網頁樣式?,HTML,CSS,JavaScript,CSS
+哪個 HTML 標籤用來建立連結?,<a>,<link>,<href>,<a>
+在 JavaScript 中，單行註解使用哪個符號?,//,<!-- -->,/* */,//
+哪個運算子可用來串接（連接）字串?,+,&,.,%,+
+哪個 CSS 屬性用來改變文字顏色?,color,background,font-size,color
+在現代 JavaScript 中，哪個關鍵字可用來宣告變數?,var,const,let,let
+哪個 HTML 標籤用來插入圖片?,<img>,<image>,<src>,<img>
+JavaScript 的布林值通常是哪兩個?,true 和 false,yes 和 no,1 和 0,true 和 false
+CSS 全名是什麼?,Cascading Style Sheets,Computer Style System,Creative Styling Sheets,Cascading Style Sheets
+哪個 HTML 標籤通常用於標題（最大的標題）?,<h1>,<p>,<b>,<h1>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="com.example.simplequiz" version="1"
+          xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+          xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 
+                              http://www.imsproject.org/xsd/imscp_rootv1p1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://ltsc.ieee.org/xsd/LOM">
+      <general>
+        <title>
+          <string xml:lang="zh-TW">簡易程式題測驗（p5.js）</string>
+        </title>
+        <description>
+          <string xml:lang="zh-TW">適合新手的程式相關選擇題測驗，整合 p5.js 前端互動與 SCORM 成績回報。</string>
+        </description>
+      </general>
+    </lom>
+  </metadata>
+
+  <organizations default="org1">
+    <organization identifier="org1">
+      <title>簡易程式題測驗</title>
+      <item identifier="item1" identifierref="res1">
+        <title>程式題測驗（p5）</title>
+      </item>
+    </organization>
+  </organizations>
+
+  <resources>
+    <resource identifier="res1" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html" />
+      <file href="sketch.js" />
+      <file href="scorm_api_wrapper.js" />
+      <file href="questions.csv" />
+    </resource>
+  </resources>
+</manifest>

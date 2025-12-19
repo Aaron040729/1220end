@@ -1,0 +1,22 @@
+{
+  "name": "20251030-main1",
+  "version": "1.0.0",
+  "description": "A quiz system packaged for SCORM to be used in Moodle.",
+  "main": "src/js/app.js",
+  "scripts": {
+    "start": "http-server src",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "dependencies": {
+    "http-server": "^0.12.3"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "SCORM",
+    "Moodle",
+    "quiz",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}

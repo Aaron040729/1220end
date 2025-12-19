@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測驗系統</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scorm_api_wrapper.js"></script>
+    <script src="js/questions-parser.js"></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <div id="quiz-container">
+        <h1>測驗系統</h1>
+        <div id="question"></div>
+        <div id="options"></div>
+        <button id="submit" onclick="submitAnswer()">提交答案</button>
+        <div id="result"></div>
+    </div>
+    <!-- SCORM 與題目由 js/app.js 負責初始化 -->
+</body>
+</html>
